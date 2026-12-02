@@ -188,6 +188,14 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
     }
+    .app-trailer { margin: 30px 0 0; }
+    .app-trailer h3 { margin: 0 0 10px; font-size: 1rem; }
+    .app-trailer video {
+      display: block; width: 100%; max-width: 960px; height: auto;
+      aspect-ratio: 16 / 9; background: var(--surface);
+      border: 1px solid var(--line); border-radius: 8px;
+    }
+    .app-trailer figcaption { margin-top: 8px; color: var(--muted); font-size: .83rem; }
   </style>
 </head>
 <body>
@@ -326,6 +334,14 @@
             <a class="button" href="https://fusion-frontier-lab.base44.app" target="_blank" rel="noopener noreferrer">Fusion Frontier Lab を開く <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <figure class="app-trailer" aria-labelledby="app-trailer-title">
+          <h3 id="app-trailer-title">Fusion Frontier Lab 紹介動画</h3>
+          <video controls playsinline preload="none" width="960" height="540"
+                 poster="assets/fusion-frontier-lab-trailer.jpg" aria-labelledby="app-trailer-title">
+            <source src="assets/fusion-frontier-lab-trailer.mp4" type="video/mp4">
+          </video>
+          <figcaption>24秒・BGM付き。<a href="assets/fusion-frontier-lab-trailer.mp4">動画ファイルを開く</a></figcaption>
+        </figure>
       </section>
     </main>
 
